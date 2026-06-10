@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "./quiz_app.css"
 export const Main_core = () => {
     const quations = [
@@ -28,13 +29,14 @@ export const Main_core = () => {
 ]
     return (
         <div className="Fdiv">
-            <h3>Q1 {quations[0].quation} </h3>
+            <h1>Q1 {quations[0].quation} </h1>
             <div className="Sdiv">
-                <button><h3>A/ {quations[0].options[0]}</h3></button><br />
-                <button><h3>B/ {quations[0].options[1]}</h3></button><br />
-                <button><h3>C/ {quations[0].options[2]}</h3></button><br />
-                <button><h3>D/ {quations[0].options[3]}</h3></button><br />
+                <h3 className="choo" ><input name="choice" type="radio" value={'A'}></input>A/ {quations[0].options[0]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={'B'}></input>B/ {quations[0].options[1]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={'C'}></input>C/ {quations[0].options[2]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={'D'}></input>D/ {quations[0].options[3]}</h3>
             </div>
+            <button className="sub_button"><h3>submit</h3></button>
         </div>
     );
 }
