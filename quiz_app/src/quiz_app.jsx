@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { use, useState } from "react";
 import "./quiz_app.css"
 export const Main_core = () => {
     const quations = [
@@ -27,16 +27,32 @@ export const Main_core = () => {
         answer : 'byte'
     }
 ]
+    
+    const[count ,setcount] =  useState(0)
+
+    const Q_changer = () => {
+        setcount(count +1)
+    }
+    const Q_back = () => {
+        setcount(count -1)
+    }
+        
     return (
         <div className="Fdiv">
-            <h1>Q1 {quations[0].quation} </h1>
+            <h1>Q{count + 1} {quations[count].quation} </h1>
             <div className="Sdiv">
-                <h3 className="choo" ><input name="choice" type="radio" value={'A'}></input>A/ {quations[0].options[0]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={'B'}></input>B/ {quations[0].options[1]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={'C'}></input>C/ {quations[0].options[2]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={'D'}></input>D/ {quations[0].options[3]}</h3>
+                <h3 className="choo" ><input name="choice" type="radio" value={'A'}></input>A/ {quations[count].options[0]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={'B'}></input>B/ {quations[count].options[1]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={'C'}></input>C/ {quations[count].options[2]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={'D'}></input>D/ {quations[count].options[3]}</h3>
             </div>
-            <button className="sub_button"><h3>submit</h3></button>
+            {
+              
+                count!= quations.length -1 && (<button className="sub_button" onClick={Q_changer}><h3>submit</h3></button>)
+            }
+            {
+                count!= 0 && <button className="sub_button2" onClick={Q_back}><h3>back</h3></button>  
+            }
         </div>
     );
 }

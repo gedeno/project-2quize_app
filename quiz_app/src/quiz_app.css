@@ -2,13 +2,14 @@
     text-align: left;
     background: #0c55a9;
     width: 600px;
-    height: 400px;
+    height: 500px;
     margin: 20px;
     padding: 50px;
     border-radius: 20px;
     border-style:groove;
     border-color: rgb(1, 95, 189);
     border-width: 10px;
+    padding-top: 0px;
 }
 .Sdiv{
     text-align: left;
@@ -32,6 +33,17 @@
 }
 .sub_button{
     float: right;
+    font-size: 15px;
+    width: 100px;
+    height: 50px;
+    margin: 5px;
+    border-color: black;
+    border-width: 6px;
+    border-radius: 15px;
+    padding-bottom: 30px;
+}
+.sub_button2{
+    float: left;
     font-size: 15px;
     width: 100px;
     height: 50px;
