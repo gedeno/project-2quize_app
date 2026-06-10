@@ -1,0 +1,21 @@
+.Fdiv{
+    text-align: left;
+    background: #0c55a9;
+    width: 600px;
+    height: 400px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    border-style:groove;
+    border-color: rgb(1, 95, 189);
+    border-width: 10px;
+}
+.Sdiv{
+    text-align: left;
+    background: #037d77;
+    width: 500px;
+    height: 300px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
