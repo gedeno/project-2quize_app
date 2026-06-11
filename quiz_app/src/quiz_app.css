@@ -1,7 +1,7 @@
 .Fdiv{
     text-align: left;
     background: #0c55a9;
-    height: 500px;
+    color:white;
     margin: 20px;
     padding: 50px;
     border-radius: 20px;
@@ -13,37 +13,57 @@
     align-self: center;
     flex-direction: column;
     max-width: 90%;
+    max-height: 90%,
 } 
 .ques{
+    font-size: 30px;
+    max-width: 90%;
+    min-width: 90%;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    background: #530710;
     stroke: #000;
     stroke-width: 10px;
     text-shadow: 2px 3px 4px black;
+    box-shadow: 2px 3px 4px black;
 }
 
 .Sdiv{
     text-align: left;
     background: #037d77;
-    width: 500px;
-    height: 270px;
     margin: 20px;
     padding: 20px;
     border-radius: 20px;
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    max-width: 90%;
+    min-width: 90%;
+    max-height: 90%;
+    box-shadow: 4px 4px 4px black;
 }
 .choo {
-    font-size: 25px;
-    width: 450px;
-    height: 50px;
+    font-size: 30px;
+    background: #ea8602;
+    color: #ffffff;
+    max-width: 90%;
+    min-width: 90%;
+    max-height:90% ;
+    min-height: 90%;
     margin: 10px;
-    padding: 3px;
-    border-color: black;
-    border-width: 6px;
+    padding: 10px;
     border-radius: 15px;
-    background: #000;
+    border-color: #ffffff;
+    border-width: 5px;
+    box-shadow: 2px 3px 4px black;
 }
 .choo:hover{
     scale: 1.02;
 }
 .sub_button{
+    background: #2d2c2c;
+    color: white;
     float: right;
     font-size: 15px;
     width: 100px;
@@ -58,8 +78,11 @@
     scale: 1.1;
 }
 .back{
-    float: left;
+     background: #2d2c2c;
+    color: white;
+    align-self: flex-start;
     font-size: 15px;
+    display: inline-block;
     width: 100px;
     height: 50px;
     margin: 5px;

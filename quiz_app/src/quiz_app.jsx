@@ -57,18 +57,19 @@ export const Main_core = () => {
             navigate(`/score/${score}`)   
     return (
         <div className="Fdiv">
-            <h1 className="ques">Q{count + 1} {quations[count].quation} </h1>
+            <div className="ques">Q{count + 1} {quations[count].quation} </div>
             <div className="Sdiv">
-                <h3 className="choo" ><input name="choice" type="radio" value={quations[count].options[0]} onClick={anssetter}></input>A/ {quations[count].options[0]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={quations[count].options[1]} onClick={anssetter}></input>B/ {quations[count].options[1]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={quations[count].options[2]} onClick={anssetter}></input>C/ {quations[count].options[2]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={quations[count].options[3]} onClick={anssetter}></input>D/ {quations[count].options[3]}</h3>
+                <div className="choo" ><input name="choice" type="radio" value={quations[count].options[0]} onClick={anssetter}></input>A/ {quations[count].options[0]}</div>
+                <div className="choo"><input name="choice" type="radio" value={quations[count].options[1]} onClick={anssetter}></input>B/ {quations[count].options[1]}</div>
+                <div className="choo"><input name="choice" type="radio" value={quations[count].options[2]} onClick={anssetter}></input>C/ {quations[count].options[2]}</div>
+                <div className="choo"><input name="choice" type="radio" value={quations[count].options[3]} onClick={anssetter}></input>D/ {quations[count].options[3]}</div>
             </div>
-            
-            {
-                count!= 0 && <button className="back" onClick={Q_back}><h3>back</h3></button>  
-            }
-            <button className="sub_button" onClick={ansCheck}><h3>submit</h3></button>
+            <div>
+                {
+                    count!= 0 && <button className="back" onClick={Q_back}><h3>back</h3></button>  
+                }
+                <button className="sub_button" onClick={ansCheck}><h3>submit</h3></button>
+            </div>
         </div>
     );
 }
