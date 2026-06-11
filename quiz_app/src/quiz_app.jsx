@@ -45,15 +45,16 @@ export const Main_core = () => {
             const temp = score+1
             setscore(temp)
         }
-        if(count == quations.length-1)
-            navigate(`/score/${score}`)
+        
         setcount(count +1)
     }
     const anssetter = (e) => {
         setAns(e.target.value)
         console.log(e.target.value)
     }
-    console.log(score)   
+    console.log(score)
+    if(count == quations.length)
+            navigate(`/score/${score}`)   
     return (
         <div className="Fdiv">
             <h1 className="ques">Q{count + 1} {quations[count].quation} </h1>

@@ -1,7 +1,6 @@
 .Fdiv{
     text-align: left;
     background: #0c55a9;
-    width: 600px;
     height: 500px;
     margin: 20px;
     padding: 50px;
@@ -10,6 +9,10 @@
     border-color: rgb(1, 95, 189);
     border-width: 10px;
     padding-top: 0px;
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    max-width: 90%;
 } 
 .ques{
     stroke: #000;
