@@ -10,7 +10,13 @@
     border-color: rgb(1, 95, 189);
     border-width: 10px;
     padding-top: 0px;
+} 
+.ques{
+    stroke: #000;
+    stroke-width: 10px;
+    text-shadow: 2px 3px 4px black;
 }
+
 .Sdiv{
     text-align: left;
     background: #037d77;
@@ -31,6 +37,9 @@
     border-radius: 15px;
     background: #000;
 }
+.choo:hover{
+    scale: 1.02;
+}
 .sub_button{
     float: right;
     font-size: 15px;
@@ -42,7 +51,10 @@
     border-radius: 15px;
     padding-bottom: 30px;
 }
-.sub_button2{
+.sub_button:hover{
+    scale: 1.1;
+}
+.back{
     float: left;
     font-size: 15px;
     width: 100px;
@@ -52,4 +64,7 @@
     border-width: 6px;
     border-radius: 15px;
     padding-bottom: 30px;
+}
+.back:hover{
+    scale: 1.1;
 }

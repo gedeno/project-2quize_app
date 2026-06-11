@@ -1,10 +1,13 @@
 import { use, useState } from "react";
 import "./quiz_app.css"
+import { useNavigate } from "react-router-dom";
+
 export const Main_core = () => {
-    const quations = [
+    const [ans, setAns] = useState(null)
+    const quations = [  
     { quation : 'what does CPu stand for?',
-        options : ['centtral processing unit' , 'compter power unit', 'centeral program unit' , 'control processing unit'],
-        answer :'centtral processing unit'
+        options : ['central processing unit' , 'compter power unit', 'centeral program unit' , 'control processing unit'],
+        answer :'central processing unit'
     },
     {
         quation : 'which device is used to enter used to enter data into a computer?',
@@ -27,7 +30,7 @@ export const Main_core = () => {
         answer : 'byte'
     }
 ]
-    
+    const navigate = useNavigate()
     const[count ,setcount] =  useState(0)
 
     const Q_changer = () => {
@@ -36,23 +39,35 @@ export const Main_core = () => {
     const Q_back = () => {
         setcount(count -1)
     }
-        
+    const[score , setscore] = useState(0)
+    const ansCheck =(e) => {
+        if(quations[count].answer === ans){
+            const temp = score+1
+            setscore(temp)
+        }
+        if(count == quations.length-1)
+            navigate(`/score/${score}`)
+        setcount(count +1)
+    }
+    const anssetter = (e) => {
+        setAns(e.target.value)
+        console.log(e.target.value)
+    }
+    console.log(score)   
     return (
         <div className="Fdiv">
-            <h1>Q{count + 1} {quations[count].quation} </h1>
+            <h1 className="ques">Q{count + 1} {quations[count].quation} </h1>
             <div className="Sdiv">
-                <h3 className="choo" ><input name="choice" type="radio" value={'A'}></input>A/ {quations[count].options[0]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={'B'}></input>B/ {quations[count].options[1]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={'C'}></input>C/ {quations[count].options[2]}</h3>
-                <h3 className="choo"><input name="choice" type="radio" value={'D'}></input>D/ {quations[count].options[3]}</h3>
+                <h3 className="choo" ><input name="choice" type="radio" value={quations[count].options[0]} onClick={anssetter}></input>A/ {quations[count].options[0]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={quations[count].options[1]} onClick={anssetter}></input>B/ {quations[count].options[1]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={quations[count].options[2]} onClick={anssetter}></input>C/ {quations[count].options[2]}</h3>
+                <h3 className="choo"><input name="choice" type="radio" value={quations[count].options[3]} onClick={anssetter}></input>D/ {quations[count].options[3]}</h3>
             </div>
+            
             {
-              
-                count!= quations.length -1 && (<button className="sub_button" onClick={Q_changer}><h3>submit</h3></button>)
+                count!= 0 && <button className="back" onClick={Q_back}><h3>back</h3></button>  
             }
-            {
-                count!= 0 && <button className="sub_button2" onClick={Q_back}><h3>back</h3></button>  
-            }
+            <button className="sub_button" onClick={ansCheck}><h3>submit</h3></button>
         </div>
     );
 }
